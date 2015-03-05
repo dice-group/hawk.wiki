@@ -6,7 +6,7 @@ Welcome to the hawk wiki!
 git clone https://github.com/AKSW/hawk.git
 ```
 
-After cloning make sure the class src/main/java/org/aksw/hawk/querybuilding/SPARQL.java points to a valid enpoint (FUSEKI + full-text-feature-actived).
+After cloning make sure the class src/main/java/org/aksw/hawk/querybuilding/SPARQL.java points to a valid endpoint (FUSEKI + full-text-feature-activated). For setting up local Fuseki Endpoint see next step.
 
 Run HAWK via src/main/java/org/aksw/hawk/Hawk.java
 
